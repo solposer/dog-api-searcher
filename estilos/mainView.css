@@ -1,0 +1,36 @@
+.name-imput{
+    height: 30px;
+    width: 300px;
+}
+
+body{
+    font-family: system-ui, -apple-system
+}
+
+.loading-image{
+    height:40px
+
+}
+.imputs-container{
+    display:flex;
+    flex-direction: row;
+    column-gap: 20px;
+    align-items: center;
+    margin:20px;
+
+}
+select{
+    height: 30px;
+    width: 60px;
+}
+#buscar-buttom{
+    height: 50px;
+    width:100px ;
+}
+h4{
+    margin-top:0px;
+    margin-bottom: 10px;
+}
+.option-imputs{
+    width:150px
+}

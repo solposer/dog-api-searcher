@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Buscador de Razas</title>
+         <link rel="stylesheet" href="estilos/gridResults.css">
+         <link rel="stylesheet" href="estilos/mainView.css">
+    </head>
+    <body>
+        <h1> Busca perros </h1>
+        <div class="imputs-container">
+            <div>
+                <h4>Raza: </h4>
+                <input type="text" class="name-imput" placeholder="Raza de perro..."> 
+            </div>
+            <div class="option-imputs">
+                <h4>Barking:</h4>
+                <select id="barking-filter">
+                    <option value=""></option>
+                    
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+            </div>
+            <div class="option-imputs">
+                <h4>Energy:</h4>
+                <select id="energy-filter">
+                    <option value=""></option>
+                    
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+            </div>
+            <div class="option-imputs">
+                <h4>Protectiveness:</h4>
+                <select id="protectiveness-filter">
+                    <option value=""></option>
+                   
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+            </div>
+            <div class="option-imputs">
+                <h4>Trainability:</h4>
+                <select id="trainability-filter">
+                    <option value=""></option>
+                    
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+            </div>
+            <button id="buscar-buttom">
+                Buscar
+            </button>
+        </div>
+        <div class="results-container">
+        
+        </div>
+        <div class="no-results">
+            Sin resultados :(
+        </div>
+        <div class="no-search">
+            Aqui apareceran los resultados
+        </div>
+        <div class="load">
+            <img class='loading-image' src="images/loader.webp">
+        </div>
+
+    </body>
+    <script src="dog.js"> </script>
+</html>
